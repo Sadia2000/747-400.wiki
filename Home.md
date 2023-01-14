@@ -6,7 +6,6 @@ Currently, the airliner is going through several high-profile changes, which inc
 * Internal (Cockpit) model redevelopment
 * Systems development<br><br><br>
 ***
-<br><br>
 ### _**Additional Pages**_
 ***
 <br>
