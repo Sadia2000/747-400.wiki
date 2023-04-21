@@ -12,3 +12,5 @@ Currents features include:
 * New (temporary) cockpit lighting
 * New Electronic Flight Bag (EFB)
 * Better general simulation
+* Creation of Rolls Royce and Pratt And Whitney variants.
+* New exterior model (implemented, under active development)
