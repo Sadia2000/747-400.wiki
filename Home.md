@@ -8,7 +8,7 @@ Currently, the airliner is going through several high-profile changes, which inc
 
 
 [Link to server]
-(https://discord.gg/jZPuxwNmgw)<br>
+(https://discord.gg/ETA2pZZM26)<br>
 ***
 ### _**Additional Pages**_
 ***
